@@ -1,0 +1,1781 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Otoritesiz Düzenin Düşü: Anarşizm Nedir, Ne Değildir? — Patika Dergi</title>
+  <meta name="description" content="Kaos klişesinin ötesinde iki yüzyıllık özgürlükçü düşünce geleneği: Proudhon, Bakunin, Kropotkin, Emma Goldman ve Tolstoy portreleriyle kapsamlı anarşizm dosyası." />
+  <meta property="og:title" content="Otoritesiz Düzenin Düşü: Anarşizm Nedir, Ne Değildir? — Patika Dergi" />
+  <meta property="og:description" content="Kaos klişesinin ötesinde iki yüzyıllık özgürlükçü düşünce geleneği, kurucu düşünür portreleri ve tarihsel deneyimler." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://patikadergi.org/yazilar/otoritesiz-duzenin-dusu-anarsizm.html" />
+  <meta property="og:image" content="https://patikadergi.org/assets/images/anarsizm/kapak.jpg" />
+  <link rel="canonical" href="https://patikadergi.org/yazilar/otoritesiz-duzenin-dusu-anarsizm.html" />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo-mark.svg" />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --card: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --border: #e3ddd3;
+      --border-soft: #eee9e0;
+      --accent: #b9382c;
+      --accent-soft: rgba(185, 56, 44, 0.11);
+      --accent-border: rgba(185, 56, 44, 0.35);
+      --shadow: 0 14px 36px -14px rgba(28, 25, 23, 0.22);
+      --font-serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    body.dark-mode {
+      --bg: #141311;
+      --card: #1d1b18;
+      --ink: #f3efe8;
+      --muted: #b0a89c;
+      --border: #322e29;
+      --border-soft: #272420;
+      --accent: #e05a4d;
+      --accent-soft: rgba(224, 90, 77, 0.16);
+      --accent-border: rgba(224, 90, 77, 0.42);
+      --shadow: 0 16px 40px -14px rgba(0, 0, 0, 0.55);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+
+    /* Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--border);
+      z-index: 60;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: var(--accent);
+      transition: width 0.08s linear;
+    }
+
+    /* Sticky Top Header */
+    .mag-header {
+      position: sticky;
+      top: 3px;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 94%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .mag-header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .mag-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .mag-brand img {
+      width: 24px;
+      height: 24px;
+    }
+    .mag-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+    .mag-brand-text strong {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .mag-brand-text small {
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+    .mag-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.2rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .mag-nav::-webkit-scrollbar { display: none; }
+    .mag-nav a {
+      padding: 0.35rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s, color 0.15s;
+    }
+    .mag-nav a:hover {
+      background: var(--card);
+      color: var(--ink);
+    }
+    .mag-nav a.back-pill {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .mag-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-shrink: 0;
+    }
+    .ctrl-btn {
+      padding: 0.32rem 0.55rem;
+      font-size: 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 0.15s, color 0.15s;
+    }
+    .ctrl-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Container */
+    .shell {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+
+    /* Masthead */
+    .masthead { margin-bottom: 2.2rem; }
+    .masthead-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      padding-bottom: 0.75rem;
+    }
+    .masthead-row strong { color: var(--ink); }
+    .double-rule {
+      border-top: 3px solid var(--ink);
+      border-bottom: 1px solid var(--border);
+      height: 6px;
+    }
+
+    /* Hero */
+    .cover-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 2.25rem;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.32rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 1.25rem;
+    }
+    .cover-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.25rem, 5.4vw, 3.85rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.15rem;
+    }
+    .cover-deck {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+      line-height: 1.55;
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+    }
+    .cover-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.45rem 1.15rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .cover-meta strong { color: var(--ink); }
+
+    /* Photo Plates */
+    .photo-figure { margin: 0 0 3.25rem; }
+    .photo-zoom-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0.55rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      box-shadow: var(--shadow);
+      cursor: zoom-in;
+      text-align: left;
+      overflow: hidden;
+    }
+    .photo-zoom-btn img {
+      width: 100%;
+      border-radius: 9px;
+      object-fit: cover;
+    }
+    .zoom-badge {
+      position: absolute;
+      bottom: 1.1rem;
+      right: 1.1rem;
+      padding: 0.32rem 0.65rem;
+      border-radius: 6px;
+      background: rgba(15, 14, 13, 0.72);
+      color: #ffffff;
+      font-size: 0.75rem;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      backdrop-filter: blur(4px);
+    }
+    .photo-zoom-btn:hover .zoom-badge { opacity: 1; }
+    .photo-caption {
+      margin-top: 0.75rem;
+      padding: 0 0.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.4rem 1rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .photo-caption strong {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Article Typography */
+    .article-body {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      line-height: 1.85;
+    }
+    .article-body.text-sm-mode { font-size: 0.98rem; line-height: 1.76; }
+    .article-body.text-lg-mode { font-size: 1.2rem; line-height: 1.92; }
+    .article-body section { margin-bottom: 4.5rem; scroll-margin-top: 76px; }
+    .article-body p { margin: 0 0 1.25rem; }
+
+    .section-tag {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.7rem;
+      font-family: var(--font-sans);
+    }
+    .section-tag span {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .section-tag::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 3.4vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1.18;
+      margin: 0 0 0.75rem;
+    }
+    .section-sub {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.6;
+      max-width: 680px;
+      margin: 0 0 1.6rem;
+    }
+
+    .drop-cap::first-letter {
+      float: left;
+      font-family: var(--font-serif);
+      font-size: 4.25rem;
+      line-height: 0.8;
+      padding: 0.16rem 0.65rem 0.08rem 0;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Inline Clickable Thinker Link */
+    .thinker-inline-btn {
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: 700;
+      color: inherit;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-color: var(--accent-border);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+      transition: color 0.15s, text-decoration-color 0.15s;
+    }
+    .thinker-inline-btn:hover {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+
+    /* Grids */
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+      gap: 2.25rem;
+      align-items: start;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    .four-col {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    /* Cards & Quotes */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.35rem;
+    }
+    .card-lg {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.75rem;
+    }
+    .quote-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 1.35rem;
+      margin: 0;
+    }
+    .quote-card p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      line-height: 1.55;
+      margin: 0 0 0.75rem;
+    }
+    .quote-card footer {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Sidebar Glossary */
+    .sidebar { display: flex; flex-direction: column; gap: 1.25rem; font-family: var(--font-sans); }
+    .eyebrow-label {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+    }
+    .glossary-item { padding-bottom: 0.85rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-soft); }
+    .glossary-item:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+    .glossary-item h4 { margin: 0 0 0.3rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .glossary-item p { margin: 0; font-size: 0.88rem; line-height: 1.55; }
+
+    /* Thinkers Portrait Grid */
+    .thinkers-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+      font-family: var(--font-sans);
+    }
+    .thinker-card {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      padding: 0;
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      cursor: pointer;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .thinker-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .thinker-thumb {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      width: 100%;
+      overflow: hidden;
+      background: #1a1613;
+    }
+    .thinker-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform 0.35s ease;
+    }
+    .thinker-card:hover .thinker-thumb img { transform: scale(1.05); }
+    .thinker-thumb::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 58px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+      pointer-events: none;
+    }
+    .thinker-year {
+      position: absolute;
+      left: 0.6rem;
+      bottom: 0.55rem;
+      z-index: 2;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: #f5efe6;
+      background: rgba(0, 0, 0, 0.52);
+      padding: 0.16rem 0.45rem;
+      border-radius: 5px;
+      backdrop-filter: blur(4px);
+    }
+    .thinker-info {
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 0.55rem;
+    }
+    .thinker-info h3 {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      line-height: 1.25;
+      margin: 0 0 0.2rem;
+    }
+    .thinker-card:hover .thinker-info h3 { color: var(--accent); }
+    .thinker-role-mini { font-size: 0.76rem; color: var(--muted); margin: 0; }
+    .thinker-cta {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Principle Cards */
+    .pillar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.65rem;
+      font-family: var(--font-sans);
+    }
+    .pillar-num {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .pill-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.2rem 0.6rem;
+    }
+    .pillar-title { font-size: 1.25rem; margin: 0 0 0.65rem; }
+    .mini-quote {
+      border-left: 2px solid var(--accent);
+      padding-left: 0.85rem;
+      font-style: italic;
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin: 0.65rem 0 0;
+    }
+
+    /* Infographic Switcher */
+    .diag-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+      font-family: var(--font-sans);
+    }
+    .diag-btns { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .diag-btn {
+      padding: 0.42rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .diag-btn.is-active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .diag-panel {
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 1rem;
+      font-family: var(--font-sans);
+    }
+    .diag-panel.is-accent { border-color: var(--accent-border); }
+    .diag-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .diag-note { font-size: 0.8rem; color: var(--muted); line-height: 1.55; margin: 0.5rem 0 0; }
+    .single-centered { grid-template-columns: minmax(0, 560px); justify-content: center; }
+
+    /* Mutual Aid Spread */
+    .mutual-spread {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: center;
+    }
+
+    /* Spectrum Tabs */
+    .tab-strip {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.75rem;
+      scrollbar-width: none;
+      font-family: var(--font-sans);
+    }
+    .tab-strip::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .stream-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      padding-top: 1rem;
+      margin-top: 1rem;
+      border-top: 1px solid var(--border-soft);
+      font-family: var(--font-sans);
+    }
+
+    /* Chronology */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 1rem;
+      border-left: 2px solid var(--border);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+    }
+    .timeline li { margin-bottom: 0.7rem; line-height: 1.5; color: var(--muted); }
+    .timeline li:last-child { margin-bottom: 0; }
+    .timeline strong { font-family: var(--font-mono); color: var(--ink); }
+
+    /* Accordion */
+    .qa-list { display: flex; flex-direction: column; gap: 0.75rem; font-family: var(--font-sans); }
+    .qa-item {
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .qa-trigger {
+      width: 100%;
+      padding: 1rem 1.25rem;
+      background: transparent;
+      border: 0;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      cursor: pointer;
+    }
+    .qa-trigger span:first-child {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.08rem;
+    }
+    .qa-icon { font-family: var(--font-mono); font-size: 1.25rem; color: var(--accent); }
+    .qa-body {
+      padding: 0.85rem 1.25rem 1.2rem;
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .qa-body strong { color: var(--ink); }
+
+    /* Modern Echo Cards */
+    .echo-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.7rem;
+    }
+    .echo-card h4 { margin: 0 0 0.3rem; font-size: 0.92rem; }
+    .echo-card p { margin: 0; font-size: 0.8rem; color: var(--muted); line-height: 1.55; }
+
+    /* Conclusion */
+    .conclusion-box {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 2.5rem 2rem;
+    }
+    .conclusion-box::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--accent);
+    }
+    .conclusion-inner { max-width: 720px; margin: 0 auto; }
+    .end-mark {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      margin-left: 6px;
+      vertical-align: baseline;
+    }
+
+    /* Footer */
+    .mag-footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .footer-links a, .footer-links button {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      color: var(--muted);
+      font-size: 0.8rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .footer-links a:hover, .footer-links button:hover { color: var(--ink); }
+
+    /* Modals */
+    .hidden { display: none !important; }
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(12, 11, 10, 0.78);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      animation: fadeIn 0.18s ease-out;
+    }
+    .modal-dialog {
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      animation: riseIn 0.22s ease-out;
+    }
+    .modal-top {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: color-mix(in srgb, var(--card) 95%, transparent);
+      backdrop-filter: blur(6px);
+      padding: 0.9rem 1.25rem;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.78rem;
+    }
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-close:hover { border-color: var(--accent); color: var(--accent); }
+    .modal-content { padding: 1.5rem; }
+    .modal-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 250px) minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .modal-portrait-frame {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 0.4rem;
+    }
+    .modal-portrait-frame img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 8px;
+    }
+    .modal-works { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.45rem; }
+    .work-chip {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.8rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .modal-footer {
+      padding: 0.9rem 1.25rem;
+      border-top: 1px solid var(--border-soft);
+      background: var(--bg);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .modal-nav-btn {
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .modal-nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Lightbox */
+    .lightbox-inner {
+      max-width: 1020px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .lightbox-close {
+      align-self: flex-end;
+      margin-bottom: 0.75rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .lightbox-img {
+      max-height: 78vh;
+      width: auto;
+      max-width: 100%;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+    }
+    .lightbox-caption {
+      margin-top: 0.85rem;
+      max-width: 680px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.9);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.92rem;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes riseIn { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .split-grid, .mutual-spread { grid-template-columns: 1fr; }
+      .thinkers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .four-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .two-col, .stream-meta-grid, .modal-grid { grid-template-columns: 1fr; }
+      .thinkers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .four-col { grid-template-columns: 1fr; }
+      .mag-brand-text small, .hide-mobile { display: none; }
+      .shell { padding: 1.5rem 1rem 3rem; }
+      .card-lg { padding: 1.25rem; }
+      .modal-portrait-frame { max-width: 220px; margin: 0 auto; }
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #111111 !important; }
+      .photo-zoom-btn { box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div class="progress-track no-print">
+    <div id="progressBar" class="progress-fill"></div>
+  </div>
+
+  <!-- Sticky Patika Dergi Header -->
+  <header class="mag-header no-print">
+    <div class="mag-header-inner">
+      <a class="mag-brand" href="../index.html" aria-label="Patika Dergi Ana Sayfa">
+        <img src="../assets/images/logo-mark.svg" alt="" />
+        <span class="mag-brand-text">
+          <strong>Patika Dergi</strong>
+          <small>patikadergi.org</small>
+        </span>
+      </a>
+
+      <nav class="mag-nav" aria-label="Makale Bölümleri">
+        <a href="../yazilar.html" class="back-pill">← Yazılar</a>
+        <a href="#duzen">Düzen</a>
+        <a href="#mimarlar">Düşünürler</a>
+        <a href="#ilkeler">İlkeler</a>
+        <a href="#spektrum">Akımlar</a>
+        <a href="#tarih">Tarih</a>
+        <a href="#elestiriler">Tartışma</a>
+      </nav>
+
+      <div class="mag-controls">
+        <button id="fontDown" type="button" class="ctrl-btn" title="Yazıyı küçült">A−</button>
+        <button id="fontUp" type="button" class="ctrl-btn" title="Yazıyı büyüt">A+</button>
+        <button id="themeToggle" type="button" class="ctrl-btn" title="Gece / Gündüz modu" aria-label="Gece modu">☾</button>
+        <button onclick="window.print()" type="button" class="ctrl-btn hide-mobile" title="Yazdır">Yazdır</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="kapak" class="shell">
+
+    <!-- Patika Dergi Masthead -->
+    <div class="masthead">
+      <div class="masthead-row">
+        <span><strong>PATİKA DERGİ</strong> • patikadergi.org</span>
+        <span>Siyaset Felsefesi &amp; Düşünce Dosyası</span>
+        <span>28 Aralık 2026 • 6 Dk Okuma</span>
+      </div>
+      <div class="double-rule"></div>
+    </div>
+
+    <!-- Cover Headline -->
+    <header class="cover-header">
+      <div class="kicker"><span>Dosya Yazısı</span><span>•</span><span>an-arkhos</span></div>
+      <h1 class="cover-title">Otoritesiz Düzenin Düşü</h1>
+      <p class="cover-deck">
+        Anarşizm Nedir, Ne Değildir? Kaos klişesinin ötesinde iki yüzyıllık özgürlükçü düşünce geleneğine kapsamlı bir bakış.
+      </p>
+      <div class="cover-meta">
+        <span><strong>Bölüm:</strong> Yazılar · Felsefe</span>
+        <span aria-hidden="true">•</span>
+        <span><strong>Yayın:</strong> Patika Dergi</span>
+        <span aria-hidden="true">•</span>
+        <span><strong>Etkileşim:</strong> Düşünür portrelerine ve fotoğraflara tıklayarak açabilirsiniz</span>
+      </div>
+    </header>
+
+    <!-- Photo 01: Cover Photograph -->
+    <figure class="photo-figure">
+      <button type="button" class="photo-zoom-btn photo-zoom-trigger" data-caption="Fotoğraf 01 — Gönüllü birliktelik ve yatay paylaşım: Zorlayıcı otorite olmadan bir araya gelen insanların kurduğu ortak yaşam kültürü.">
+        <img src="../assets/images/anarsizm/kapak.jpg" alt="Tarihi taş avluda zeytin ağaçlarının gölgesinde ortak ahşap masada kitap ve ekmek paylaşan insanlar" />
+        <span class="zoom-badge no-print">Büyüt ⤢</span>
+      </button>
+      <figcaption class="photo-caption">
+        <span><strong>Fotoğraf 01 —</strong> Gönüllü birliktelik, karşılıklı rıza ve zorlayıcı güç olmadan kurulan ortak yaşamın çağdaş imgesi.</span>
+        <span style="font-family: var(--font-serif); font-style: italic;">Patika Dergi Arşiv Görseli</span>
+      </figcaption>
+    </figure>
+
+    <!-- Article Body -->
+    <article id="articleRoot" class="article-body">
+
+      <!-- SECTION I -->
+      <section id="duzen">
+        <div class="split-grid">
+          <div>
+            <p class="drop-cap">
+              Günlük dilde <strong>"anarşi"</strong> kelimesi telaffuz edildiğinde çoğu insanın zihninde aynı imgeler canlanır: yanan barikatlar, kuralsızlık, kaos ve herkesin herkese karşı savaştığı bir düzensizlik hali. Oysa siyaset felsefesi tarihinde <strong>anarşizm</strong>, tam da bu yaygın önyargının zıddını savunan, derinlikli ve iki yüzyılı aşkın bir entelektüel birikime sahip bir özgürlükçü düşünce geleneğidir.
+            </p>
+            <p>
+              Kelime, Antik Yunanca <em>"yönetici veya hükümdar olmadan"</em> anlamına gelen <strong>an-arkhos</strong> kökünden türemiştir. Anarşizm "kuralsızlık" değil, <strong>hükümdarsızlık</strong> demektir. Temel sorusu son derece yalın ama sarsıcıdır: <em>İnsanlar, tepelerinde zor kullanma tekeline sahip bir devlet veya hiyerarşik bir otorite olmadan, eşitlik ve gönüllü dayanışma temelinde kendi yaşamlarını örgütleyebilir mi?</em>
+            </p>
+
+            <div style="margin-top: 2.2rem;">
+              <div class="section-tag"><span>Bölüm I</span></div>
+              <h2 class="section-title">Kaos Değil, Gönüllü Düzen</h2>
+              <p>
+                Anarşist düşüncenin kurucularından Fransız filozof <button type="button" class="thinker-inline-btn" data-open-thinker="proudhon">Pierre-Joseph Proudhon</button>, 1840 yılında yayımlanan <em>Mülkiyet Nedir?</em> adlı eserinde kendini açıkça "anarşist" olarak tanımlayan ilk düşünür oldu. Proudhon'un meşhur ifadesiyle <em>"toplum, düzeni anarşide arar"</em>. Bugün anarşizmin simgesi haline gelen daire içindeki "A" (Ⓐ) işareti de tam olarak bu fikri, yani <strong>"Anarşi düzendir"</strong> ilkesini temsil eder.
+              </p>
+              <p>
+                Burada kastedilen düzen, yukarıdan polis, ordu ve yasalarla dayatılan bir itaat düzeni değildir. Aksine; insanların kendi ihtiyaçlarını, üretimini ve toplumsal ilişkilerini <strong>aşağıdan yukarıya</strong>, karşılıklı rıza ve federatif ağlar yoluyla kurduğu organik bir düzendir.
+              </p>
+            </div>
+          </div>
+
+          <aside class="sidebar">
+            <div class="card">
+              <div class="eyebrow-label">Kavram Sözlüğü</div>
+              <div class="glossary-item">
+                <h4>Yaygın Yanılgı</h4>
+                <p>Anarşi = Kuralsızlık, karmaşa, şiddet ve toplumsal çözülme.</p>
+              </div>
+              <div class="glossary-item">
+                <h4 style="color: var(--accent);">Felsefi Anlam</h4>
+                <p><strong>An-arkhos:</strong> Yöneten–yönetilen ayrımının olmadığı, gönüllü iş birliğine dayalı özyönetim düzeni.</p>
+              </div>
+            </div>
+
+            <blockquote class="quote-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+                <span style="font-family:var(--font-serif); font-size:2.4rem; line-height:0.8; color:var(--accent);">“</span>
+                <span style="width:30px; height:30px; border-radius:999px; border:2px solid var(--accent); display:inline-flex; align-items:center; justify-content:center; font-family:var(--font-serif); font-weight:700; font-size:0.85rem; color:var(--accent);">A</span>
+              </div>
+              <p>Toplum, düzeni anarşide arar.</p>
+              <footer>— Pierre-Joseph Proudhon, 1840</footer>
+            </blockquote>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SECTION II: Thinkers Portrait Gallery -->
+      <section id="mimarlar">
+        <div class="section-tag"><span>Bölüm II</span></div>
+        <h2 class="section-title">Anarşizmin Düşünsel Mimarları</h2>
+        <p class="section-sub">
+          Tek bir kutsal metne dayanmayan, birbirini besleyen ve eleştiren beş kurucu ses. <strong style="color: var(--ink);">Biyografi ve alıntı dosyasını açmak için herhangi bir portreye tıklayın.</strong>
+        </p>
+
+        <div class="thinkers-grid">
+          <button type="button" class="thinker-card" data-open-thinker="proudhon">
+            <div class="thinker-thumb">
+              <img loading="lazy" src="../assets/images/anarsizm/proudhon.jpg" alt="Pierre-Joseph Proudhon arşiv portresi" />
+              <span class="thinker-year">1809–1865</span>
+            </div>
+            <div class="thinker-info">
+              <div>
+                <h3>Pierre-Joseph Proudhon</h3>
+                <p class="thinker-role-mini">Karşılıkçılık</p>
+              </div>
+              <span class="thinker-cta">Dosyayı Aç →</span>
+            </div>
+          </button>
+
+          <button type="button" class="thinker-card" data-open-thinker="bakunin">
+            <div class="thinker-thumb">
+              <img loading="lazy" src="../assets/images/anarsizm/bakunin.jpg" alt="Mihail Bakunin arşiv portresi" />
+              <span class="thinker-year">1814–1876</span>
+            </div>
+            <div class="thinker-info">
+              <div>
+                <h3>Mihail Bakunin</h3>
+                <p class="thinker-role-mini">Kolektivist Anarşizm</p>
+              </div>
+              <span class="thinker-cta">Dosyayı Aç →</span>
+            </div>
+          </button>
+
+          <button type="button" class="thinker-card" data-open-thinker="kropotkin">
+            <div class="thinker-thumb">
+              <img loading="lazy" src="../assets/images/anarsizm/kropotkin.jpg" alt="Pyotr Kropotkin arşiv portresi" />
+              <span class="thinker-year">1842–1921</span>
+            </div>
+            <div class="thinker-info">
+              <div>
+                <h3>Pyotr Kropotkin</h3>
+                <p class="thinker-role-mini">Anarko-Komünizm</p>
+              </div>
+              <span class="thinker-cta">Dosyayı Aç →</span>
+            </div>
+          </button>
+
+          <button type="button" class="thinker-card" data-open-thinker="goldman">
+            <div class="thinker-thumb">
+              <img loading="lazy" src="../assets/images/anarsizm/goldman.jpg" alt="Emma Goldman arşiv portresi" />
+              <span class="thinker-year">1869–1940</span>
+            </div>
+            <div class="thinker-info">
+              <div>
+                <h3>Emma Goldman</h3>
+                <p class="thinker-role-mini">Anarko-Feminizm</p>
+              </div>
+              <span class="thinker-cta">Dosyayı Aç →</span>
+            </div>
+          </button>
+
+          <button type="button" class="thinker-card" data-open-thinker="tolstoy">
+            <div class="thinker-thumb">
+              <img loading="lazy" src="../assets/images/anarsizm/tolstoy.jpg" alt="Lev Tolstoy arşiv portresi" />
+              <span class="thinker-year">1828–1910</span>
+            </div>
+            <div class="thinker-info">
+              <div>
+                <h3>Lev Tolstoy</h3>
+                <p class="thinker-role-mini">Pasifist Anarşizm</p>
+              </div>
+              <span class="thinker-cta">Dosyayı Aç →</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Photo 02: 19th-century Print Workshop -->
+        <figure class="photo-figure" style="margin-bottom: 0;">
+          <button type="button" class="photo-zoom-btn photo-zoom-trigger" data-caption="Fotoğraf 02 — 19. yüzyıl özgürlükçü matbaa atölyesi: dökme demir pres, el yapımı broşürler, pergel ve Bakunin'in ayakkabıcı metaforuna gönderme yapan tahta kalıp.">
+            <img loading="lazy" src="../assets/images/anarsizm/matbaa.jpg" alt="19. yüzyıl dökme demir matbaa makinesi, eski felsefe kitapları, gaz lambası ve ahşap ayakkabı kalıbı fotoğrafı" />
+            <span class="zoom-badge no-print">Büyüt ⤢</span>
+          </button>
+          <figcaption class="photo-caption">
+            <span><strong>Fotoğraf 02 —</strong> 19. yüzyıl matbaa atölyesi: özgürlükçü broşürlerin basıldığı dökme demir pres ve Bakunin'in "ayakkabıcı" örneğini simgeleyen ahşap kalıp.</span>
+            <span style="font-family: var(--font-serif); font-style: italic;">Belgesel Stüdyo Çekimi</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- SECTION III: Core Principles + SVG Comparison + Mutual Aid Photo -->
+      <section id="ilkeler">
+        <div class="section-tag"><span>Bölüm III</span></div>
+        <h2 class="section-title">Temel İlkeler: Anarşizm Neyi Savunur?</h2>
+        <p class="section-sub">Farklı akımları barındırsa da anarşist düşüncenin omurgasını dört temel etik ve örgütsel ilke oluşturur.</p>
+
+        <div class="two-col" style="margin-bottom: 2.5rem;">
+          <div class="card">
+            <div class="pillar-head"><span class="pillar-num">01</span><span class="pill-tag">Otorite Ayrımı</span></div>
+            <h3 class="pillar-title">Gayrimeşru Otoritenin Reddi</h3>
+            <p style="margin-bottom: 0.65rem;">
+              Anarşistler her türlü uzmanlığa değil, <strong>zorlayıcı ve sorgulanamaz otoriteye</strong> karşıdır. <button type="button" class="thinker-inline-btn" data-open-thinker="bakunin">Mihail Bakunin</button> bunu ünlü ayakkabıcı örneğiyle açıklar:
+            </p>
+            <p class="mini-quote">
+              "Çizme konusunda ayakkabıcının otoritesine başvururum; bir ev veya demiryolu için mimara danışırım. Ama ne ayakkabıcının ne de mimarın bana kendi otoritesini zorla dayatmasına izin veririm."
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="pillar-head"><span class="pillar-num">02</span><span class="pill-tag">Etik Tutarlılık</span></div>
+            <h3 class="pillar-title">Araçlar ve Amaçların Birliği</h3>
+            <p style="margin-bottom: 0;">
+              Anarşizme göre özgür bir topluma otoriter yöntemlerle ulaşılamaz. Kullanılan yöntem, hedeflenen toplumun tohumlarını içinde taşımalıdır. Bu nedenle hiyerarşik partiler ve tepeden inmeci yapılar yerine yatay meclisler, konsensüs ve doğrudan demokrasi savunulur.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="pillar-head"><span class="pillar-num">03</span><span class="pill-tag">Federasyon</span></div>
+            <h3 class="pillar-title">Özyönetim ve Adem-i Merkeziyet</h3>
+            <p style="margin-bottom: 0;">
+              Kararlar, o karardan doğrudan etkilenen insanlar tarafından alınmalıdır. İşyerlerini işçilerin, mahalleleri mahalle meclislerinin yönettiği; yerelden genele doğru gönüllü olarak birleşen ve her an geri çağrılabilir delegelere dayanan bir federasyon modeli önerilir.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="pillar-head"><span class="pillar-num">04</span><span class="pill-tag">Dayanışma</span></div>
+            <h3 class="pillar-title">Karşılıklı Yardımlaşma</h3>
+            <p style="margin-bottom: 0;">
+              Hayırseverlik yukarıdan aşağıya bir güç ve minnet ilişkisi kurarken, <strong>karşılıklı yardımlaşma (mutual aid)</strong> eşitler arasında kurulan yatay bir dayanışma ağıdır. Toplumsal güvenlik bürokrasinin lütfu değil, ortak sorumluluğun doğal sonucudur.
+            </p>
+          </div>
+        </div>
+
+        <!-- SVG Architecture Infographic -->
+        <div class="card-lg" style="margin-bottom: 2.5rem;">
+          <div class="diag-bar">
+            <div>
+              <div class="eyebrow-label" style="margin-bottom: 0.2rem;">Örgütlenme Mimarisi</div>
+              <h3 style="font-family: var(--font-serif); font-size: 1.4rem; margin: 0;">Merkezi Hiyerarşi vs. Federatif Yatay Ağ</h3>
+            </div>
+            <div class="diag-btns no-print">
+              <button type="button" data-diagram="compare" class="diag-btn is-active">Karşılaştır</button>
+              <button type="button" data-diagram="hierarchy" class="diag-btn">Piramit</button>
+              <button type="button" data-diagram="network" class="diag-btn">Federatif Ağ</button>
+            </div>
+          </div>
+
+          <div id="diagramGrid" class="two-col">
+            <div id="panelHierarchy" class="diag-panel">
+              <div class="diag-panel-head">
+                <span style="color: var(--muted);">Yukarıdan Aşağıya Emir Zinciri</span>
+                <span class="pill-tag">Merkeziyetçi</span>
+              </div>
+              <svg viewBox="0 0 360 220" style="width:100%; height:auto;" role="img" aria-label="Hiyerarşik piramit diyagramı">
+                <line x1="180" y1="48" x2="110" y2="108" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <line x1="180" y1="48" x2="250" y2="108" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <line x1="110" y1="126" x2="65" y2="176" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <line x1="110" y1="126" x2="145" y2="176" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <line x1="250" y1="126" x2="215" y2="176" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <line x1="250" y1="126" x2="295" y2="176" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <rect x="115" y="18" width="130" height="32" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.5" />
+                <text x="180" y="39" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">Merkezi Otorite</text>
+                <rect x="52" y="102" width="116" height="28" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2" />
+                <text x="110" y="120" text-anchor="middle" fill="currentColor" font-size="12">Bürokrasi</text>
+                <rect x="192" y="102" width="116" height="28" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2" />
+                <text x="250" y="120" text-anchor="middle" fill="currentColor" font-size="12">Yürütme</text>
+                <circle cx="65" cy="186" r="14" fill="var(--card)" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" />
+                <circle cx="145" cy="186" r="14" fill="var(--card)" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" />
+                <circle cx="215" cy="186" r="14" fill="var(--card)" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" />
+                <circle cx="295" cy="186" r="14" fill="var(--card)" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" />
+                <text x="180" y="216" text-anchor="middle" fill="var(--muted)" font-size="12">Yönetilenler (Pasif İtaat)</text>
+              </svg>
+              <p class="diag-note">Karar alma gücü tepede toplanır; tabandakiler yalnızca kendileri adına alınan kararlara uymakla yükümlüdür.</p>
+            </div>
+
+            <div id="panelNetwork" class="diag-panel is-accent">
+              <div class="diag-panel-head">
+                <span style="color: var(--accent);">Aşağıdan Yukarıya Özyönetim</span>
+                <span class="pill-tag" style="color: var(--accent); border-color: var(--accent-border); background: var(--accent-soft);">Federatif</span>
+              </div>
+              <svg viewBox="0 0 360 220" style="width:100%; height:auto;" role="img" aria-label="Federatif yatay ağ diyagramı">
+                <line x1="180" y1="104" x2="82" y2="54" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="4 3" />
+                <line x1="180" y1="104" x2="278" y2="54" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="4 3" />
+                <line x1="180" y1="104" x2="82" y2="160" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="4 3" />
+                <line x1="180" y1="104" x2="278" y2="160" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="4 3" />
+                <line x1="82" y1="54" x2="278" y2="54" stroke="var(--accent)" stroke-opacity="0.38" stroke-width="1.5" />
+                <line x1="82" y1="160" x2="278" y2="160" stroke="var(--accent)" stroke-opacity="0.38" stroke-width="1.5" />
+                <line x1="82" y1="54" x2="82" y2="160" stroke="var(--accent)" stroke-opacity="0.38" stroke-width="1.5" />
+                <line x1="278" y1="54" x2="278" y2="160" stroke="var(--accent)" stroke-opacity="0.38" stroke-width="1.5" />
+                <rect x="26" y="34" width="112" height="36" rx="18" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5" />
+                <text x="82" y="57" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">Mahalle Meclisi</text>
+                <rect x="222" y="34" width="112" height="36" rx="18" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5" />
+                <text x="278" y="57" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">İşçi Kooperatifi</text>
+                <rect x="26" y="142" width="112" height="36" rx="18" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5" />
+                <text x="82" y="165" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">Tarım Kolektifi</text>
+                <rect x="222" y="142" width="112" height="36" rx="18" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5" />
+                <text x="278" y="165" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">Eğitim Birliği</text>
+                <circle cx="180" cy="104" r="34" fill="var(--card)" stroke="var(--accent)" stroke-width="2" />
+                <text x="180" y="101" text-anchor="middle" fill="var(--accent)" font-size="12" font-weight="700">Koordinasyon</text>
+                <text x="180" y="117" text-anchor="middle" fill="var(--muted)" font-size="12">Delege Ağı</text>
+                <text x="180" y="212" text-anchor="middle" fill="var(--muted)" font-size="12">Gönüllü Birlik • Geri Çağrılabilir Delegeler</text>
+              </svg>
+              <p class="diag-note">Her özerk birim kendi kararını verir; ortak altyapı için emir vermeyen, yalnızca koordinasyon sağlayan geçici delegeler seçilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 03: Mutual Aid Nature Spread -->
+        <div class="card-lg mutual-spread">
+          <figure style="margin: 0;">
+            <button type="button" class="photo-zoom-btn photo-zoom-trigger" style="padding: 0.4rem; box-shadow: none;" data-caption="Fotoğraf 03 — Doğada karşılıklı yardımlaşma: sabah sisinde V düzeniyle göç eden turnalar ve orman zemininde birbirine kenetlenen kadim ağaç kökleri.">
+              <img loading="lazy" src="../assets/images/anarsizm/karsilikli-yardimlasma.jpg" alt="Sabah sisinde V düzeninde uçan turnalar ve birbirine geçmiş yosunlu orman kökleri fotoğrafı" />
+              <span class="zoom-badge no-print">Büyüt ⤢</span>
+            </button>
+            <figcaption class="photo-caption" style="margin-top: 0.6rem;">
+              <span><strong>Fotoğraf 03 —</strong> Doğada dayanışma: gökyüzünde iş birliği içinde uçan turnalar ve toprak üstünde birbirine bağlanan kadim kökler.</span>
+            </figcaption>
+          </figure>
+          <div>
+            <div class="eyebrow-label">Özel Pencere • Doğa ve Evrim</div>
+            <h3 style="font-size: 1.65rem; line-height: 1.2; margin: 0 0 0.85rem;">Rekabet mi, Dayanışma mı?</h3>
+            <p>
+              19. yüzyılın popüler "güçlü olan hayatta kalır" (Sosyal Darwinizm) söylemine karşı, jeolog ve zoolog <button type="button" class="thinker-inline-btn" data-open-thinker="kropotkin">Pyotr Kropotkin</button> 1902'de <em>Karşılıklı Yardımlaşma: Evrimin Bir Faktörü</em> eserini yayımladı.
+            </p>
+            <p style="color: var(--muted); margin-bottom: 0;">
+              Sibirya'nın sert doğasındaki saha gözlemlerinden yola çıkan Kropotkin, zorlu koşullarda hayatta kalan türlerin en acımasız rekabetçiler değil, <strong style="color: var(--ink);">en güçlü iş birliği ağlarını kuran topluluklar</strong> olduğunu savundu.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION IV: Spectrum Tabs -->
+      <section id="spektrum">
+        <div class="section-tag"><span>Bölüm IV</span></div>
+        <h2 class="section-title">Tek Bir Renk Değil, Bir Spektrum</h2>
+        <p class="section-sub">
+          Anarşizm yekpare bir doktrin değildir; zamanla ekonomi, emek, birey, toplumsal cinsiyet ve ekoloji ekseninde zengin alt akımlar doğurmuştur.
+        </p>
+
+        <div class="tab-strip" role="tablist" aria-label="Anarşizm Akımları">
+          <button type="button" role="tab" aria-selected="true" data-stream="komunizm" class="tab-btn">Anarko-Komünizm</button>
+          <button type="button" role="tab" aria-selected="false" data-stream="sendikalizm" class="tab-btn">Anarko-Sendikalizm</button>
+          <button type="button" role="tab" aria-selected="false" data-stream="bireyci" class="tab-btn">Bireyci Anarşizm</button>
+          <button type="button" role="tab" aria-selected="false" data-stream="feminizm" class="tab-btn">Anarko-Feminizm</button>
+          <button type="button" role="tab" aria-selected="false" data-stream="ekoloji" class="tab-btn">Toplumsal Ekoloji</button>
+        </div>
+
+        <div id="streamPanel" class="card-lg"></div>
+      </section>
+
+      <!-- SECTION V: Historical Experiences -->
+      <section id="tarih">
+        <div class="section-tag"><span>Bölüm V</span></div>
+        <h2 class="section-title">Düşten Gerçeğe: Tarihsel Deneyimler</h2>
+        <p style="max-width: 740px; margin-bottom: 1.75rem;">
+          Anarşizm yalnızca kütüphane raflarında kalmış ütopik bir teori değildir; tarihin belirli kırılma anlarında milyonlarca insanın katılımıyla pratiğe dökülmüştür.
+        </p>
+
+        <!-- Photo 04: Barcelona 1936 -->
+        <figure class="photo-figure" style="margin-bottom: 2.25rem;">
+          <button type="button" class="photo-zoom-btn photo-zoom-trigger" data-caption="Fotoğraf 04 — 1936 Barselona'sı: İşçi kolektifleri tarafından işletilen kırmızı-siyah tramvay ve özyönetim günlerinin Akdeniz atmosferi.">
+            <img loading="lazy" src="../assets/images/anarsizm/barselona-1936.jpg" alt="1936 Barselona bulvarında kırmızı-siyah ahşap tramvay, palmiye ağaçları ve yürüyen yurttaşlar fotoğrafı" />
+            <span class="zoom-badge no-print">Büyüt ⤢</span>
+          </button>
+          <figcaption class="photo-caption">
+            <span><strong>Fotoğraf 04 —</strong> 1936 Barselona'sı: İşçi kolektifleri tarafından işletilen kırmızı-siyah tramvaylar ve özyönetim günlerinin Akdeniz atmosferi.</span>
+            <span style="font-family: var(--font-serif); font-style: italic;">35mm Arşiv Film Estetiği</span>
+          </figcaption>
+        </figure>
+
+        <div class="split-grid">
+          <div>
+            <h3 style="font-size: 1.45rem; margin: 0 0 0.75rem;">1936 Katalonya ve Aragon Kolektifleri</h3>
+            <p>
+              En bilinen örnek, <strong>1936–1939 İspanya İç Savaşı</strong> sırasında Katalonya ve Aragon'da yaşanan toplumsal devrimdir. İspanya'nın en büyük anarko-sendikalist sendikası <strong>CNT</strong> öncülüğünde milyonlarca işçi ve köylü; fabrikaları, tramvayları, tarım arazilerini ve hastaneleri patronsuz ve devletsiz bir şekilde kolektifleştirip yönetmiştir. <button type="button" class="thinker-inline-btn" data-open-thinker="goldman">Emma Goldman</button> da o dönemde İspanya'ya giderek kolektiflerin uluslararası sesi olmuştur.
+            </p>
+            <h3 style="font-size: 1.45rem; margin: 1.6rem 0 0.75rem;">1918–1921 Ukrayna: Özgür Bölge (Mahnovşçina)</h3>
+            <p style="margin-bottom: 0;">
+              Benzer biçimde, Rus İç Savaşı sırasında Ukrayna'da Nestor Mahno öncülüğünde kurulan <strong>Özgür Bölge</strong>, kısa süreli de olsa milyonlarca köylünün katıldığı devletsiz bir özyönetim deneyimi olarak tarihe geçmiştir. Bu arada <button type="button" class="thinker-inline-btn" data-open-thinker="tolstoy">Lev Tolstoy</button>'un şiddetsiz direniş geleneği ise Hindistan'dan Avrupa'ya pasifist özgürlük hareketlerine ilham vermeyi sürdürmüştür.
+            </p>
+          </div>
+
+          <aside class="sidebar">
+            <blockquote class="quote-card">
+              <div class="eyebrow-label" style="margin-bottom: 0.45rem;">Tanıklık • 1936</div>
+              <p>
+                "Sokaklarda sınıfsal hitapların yerini 'yoldaş' kelimesinin aldığı, bahşişin kaldırıldığı, sıradan insanların ilk kez kendi kaderlerinin öznesi olduğu benzersiz bir atmosferdi."
+              </p>
+              <footer>— <strong>George Orwell</strong>, <em>Katalonya'ya Selam</em></footer>
+            </blockquote>
+
+            <div class="card">
+              <div class="eyebrow-label">Kısa Zaman Çizelgesi</div>
+              <ol class="timeline">
+                <li><strong>1840</strong> — Proudhon, <em>Mülkiyet Nedir?</em> eserini yayımlar.</li>
+                <li><strong>1871</strong> — Paris Komünü, özyönetim fikrine ilham verir.</li>
+                <li><strong>1902</strong> — Kropotkin, <em>Karşılıklı Yardımlaşma</em>'yı yayımlar.</li>
+                <li><strong>1918</strong> — Ukrayna'da Mahnovşçina özgür komünleri kurulur.</li>
+                <li><strong>1936</strong> — Katalonya ve Aragon'da geniş ölçekli özyönetim.</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SECTION VI: Critiques & Modern Echoes -->
+      <section id="elestiriler">
+        <div class="section-tag"><span>Bölüm VI</span></div>
+        <h2 class="section-title">Eleştiriler, Yanıtlar ve Güncel Yankılar</h2>
+        <p class="section-sub">Anarşizme yöneltilen üç temel soruyu ve anarşist felsefenin bu itirazlara verdiği yanıtları inceleyin.</p>
+
+        <div class="qa-list" style="margin-bottom: 2.5rem;">
+          <div class="qa-item">
+            <button type="button" class="qa-trigger" aria-expanded="true">
+              <span>“İnsan doğası çıkar peşinde koşmaya meyilli değil midir?”</span>
+              <span class="qa-icon">−</span>
+            </button>
+            <div class="qa-body">
+              Anarşist düşünürler bu soruya "insanların melek olduğu" varsayımıyla değil, aksine <strong>gücün yozlaştırıcılığı</strong> üzerinden yanıt verir: <em>"Eğer insanlar doğaları gereği bencil ve kusurluysa, içlerinden bazılarının eline yasalarla, silahlarla ve hapishanelerle mutlak yetki vermek neden daha güvenli olsun?"</em>
+            </div>
+          </div>
+
+          <div class="qa-item">
+            <button type="button" class="qa-trigger" aria-expanded="false">
+              <span>“Karmaşık modern altyapılar merkezi devlet olmadan nasıl işler?”</span>
+              <span class="qa-icon">+</span>
+            </button>
+            <div class="qa-body hidden">
+              Anarşizm, koordinasyonun reddini değil, <strong>zorlayıcı merkeziyetçiliğin</strong> reddini savunur. Demiryolları, internet protokolleri veya uluslararası posta birlikleri gibi karmaşık sistemler zaten gönüllü standartlar ve federatif ağlar üzerinden işler. Önerilen model; şeffaf, emir vermeyen ve taban tarafından her an geri çağrılabilen delege ağlarıdır.
+            </div>
+          </div>
+
+          <div class="qa-item">
+            <button type="button" class="qa-trigger" aria-expanded="false">
+              <span>“Devlet ve polis olmadan toplumsal barış ve adalet nasıl korunur?”</span>
+              <span class="qa-icon">+</span>
+            </button>
+            <div class="qa-body hidden">
+              Cezalandırıcı hapishane sistemleri yerine <strong>onarıcı adalet</strong>, topluluk arabuluculuğu ve suçun ekonomik/sosyal köklerini (yoksulluk, dışlanma, mülkiyet eşitsizliği) ortadan kaldıran önleyici dayanışma mekanizmaları öne çıkarılır.
+            </div>
+          </div>
+        </div>
+
+        <div class="eyebrow-label">21. Yüzyılda Yaşayan Miras</div>
+        <div class="four-col" style="font-family: var(--font-sans);">
+          <div class="card echo-card">
+            <div class="echo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h4>Açık Kaynak Kültürü</h4>
+            <p>Hiyerarşisiz, gönüllü yazılım toplulukları ve ortak bilgi üretimi.</p>
+          </div>
+          <div class="card echo-card">
+            <div class="echo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h4>Dayanışma Ağları</h4>
+            <p>Afet ve kriz anlarında bürokrasiyi beklemeden harekete geçen yatay ağlar.</p>
+          </div>
+          <div class="card echo-card">
+            <div class="echo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h4>Gıda Kooperatifleri</h4>
+            <p>Aracısız, üretici ve tüketiciyi eşit zeminde buluşturan ekolojik modeller.</p>
+          </div>
+          <div class="card echo-card">
+            <div class="echo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h4>Kent Meclisleri</h4>
+            <p>Yerel bütçe ve yaşam alanları için doğrudan katılımcı demokrasi pratikleri.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION VII: Conclusion -->
+      <section style="margin-bottom: 1rem;">
+        <div class="card-lg conclusion-box">
+          <div class="conclusion-inner">
+            <div class="eyebrow-label" style="margin-bottom: 0.6rem;">Sonuç</div>
+            <h2 class="section-title" style="margin-bottom: 1rem;">Bir Varış Noktası Değil, Bir Pusula</h2>
+            <p>
+              Anarşizmi, tüm sorunları tek bir reçeteyle çözecek kusursuz bir ütopya planı olarak görmek ona haksızlık olur. Anarşizmin asıl gücü, her çağda yeniden sorulması gereken rahatsız edici bir eleştirel soru olmasında yatar: <em>Üzerimizdeki bu güç gerçekten meşru mu, yoksa sadece alışkanlıktan mı itaat ediyoruz?</em>
+            </p>
+            <p style="color: var(--muted); margin-bottom: 0;">
+              Ünlü dilbilimci ve düşünür Noam Chomsky'nin dediği gibi anarşizm, belki de ulaşıp durulacak nihai bir istasyon değil; tarihin her döneminde otoriteyi sorgulamamızı, özgürlük alanlarını genişletmemizi ve <strong style="color: var(--ink);">tahakkümsüz bir birlikteliği</strong> hayal etmemizi sağlayan canlı bir pusuladır. Çünkü düzeni ayakta tutan şey korku ve baskı değil, özgür insanların birbirine duyduğu sorumluluktur.<span class="end-mark" aria-hidden="true"></span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </article>
+
+    <!-- Footer -->
+    <footer class="mag-footer">
+      <div style="display:flex; align-items:center; gap:0.6rem;">
+        <img src="../assets/images/logo-mark.svg" alt="" style="width:20px; height:20px;" />
+        <span><strong style="color: var(--ink);">Patika Dergi</strong> • © 2026 patikadergi.org</span>
+      </div>
+      <div class="footer-links no-print">
+        <a href="../yazilar.html">← Yazılar Bölümüne Dön</a>
+        <a href="../felsefe.html">Felsefe</a>
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="#kapak">↑ Başa Dön</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- THINKER PORTRAIT MODAL -->
+  <div id="thinkerModal" class="modal-overlay hidden no-print" role="dialog" aria-modal="true" aria-labelledby="modalThinkerName">
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <div style="display:flex; align-items:center; gap:0.5rem;">
+          <span style="font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--accent);">Patika Portre Dosyası</span>
+          <span style="color:var(--muted);">•</span>
+          <span id="modalCounter" style="font-family:var(--font-mono); color:var(--muted);">1 / 5</span>
+        </div>
+        <button id="closeThinkerModal" type="button" class="modal-close" aria-label="Kapat">✕</button>
+      </div>
+      <div id="modalThinkerBody" class="modal-content"></div>
+      <div class="modal-footer">
+        <button id="prevThinkerBtn" type="button" class="modal-nav-btn">← Önceki Düşünür</button>
+        <button id="nextThinkerBtn" type="button" class="modal-nav-btn">Sonraki Düşünür →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHOTO LIGHTBOX MODAL -->
+  <div id="photoLightbox" class="modal-overlay hidden no-print" role="dialog" aria-modal="true" aria-label="Fotoğraf Önizleme">
+    <div class="lightbox-inner">
+      <button id="closeLightbox" type="button" class="lightbox-close">Kapat ✕</button>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    const THINKER_ORDER = ['proudhon', 'bakunin', 'kropotkin', 'goldman', 'tolstoy'];
+
+    const THINKERS = {
+      proudhon: {
+        name: "Pierre-Joseph Proudhon",
+        years: "1809 – 1865",
+        origin: "Besançon, Fransa",
+        role: "Karşılıkçılık (Mutualizm) • Kurucu Filozof",
+        img: "../assets/images/anarsizm/proudhon.jpg",
+        works: ["Mülkiyet Nedir? (1840)", "Ekonomik Çelişkiler Sistemi (1846)", "Federatif İlke (1863)"],
+        bio: "Kendini açıkça 'anarşist' olarak tanımlayan ilk siyaset filozofudur. Emeğe dayanmayan, kira, kâr ve faiz yoluyla başkasının emeğini sömüren mülkiyeti 'Mülkiyet hırsızlıktır' sözüyle eleştirdi. Devletin zorlayıcı merkeziliğinin yerini özgür üretici birliklerinin, faizsiz halk bankalarının ve gönüllü federasyonların almasını savundu.",
+        legacy: "Modern anarşizmin hem adını hem de 'anarşi düzendir' ilkesini ortaya koyarak 19. yüzyıl işçi kooperatifçiliğine ve federatif özyönetim fikrine temel oluşturdu.",
+        quote: "Yönetilmek; yaptığı her işlemde, attığı her adımda gözetlenmek, denetlenmek, kaydedilmek, damgalanmak, ölçülmek ve yargılanmaktır."
+      },
+      bakunin: {
+        name: "Mihail Bakunin",
+        years: "1814 – 1876",
+        origin: "Pryamukhino, Rusya",
+        role: "Kolektivist Anarşizm • Devrimci Düşünür",
+        img: "../assets/images/anarsizm/bakunin.jpg",
+        works: ["Tanrı ve Devlet (1882)", "Devletçilik ve Anarşi (1873)"],
+        bio: "Birinci Enternasyonal'de Karl Marx ile yaşadığı tarihsel ayrışmayla tanınır. Marx'ın 'proletarya diktatörlüğü' fikrine şiddetle karşı çıkarak, devrim adına bile olsa devlet aygıtını ele geçirenlerin kısa sürede yeni bir bürokratik egemen sınıfa dönüşeceğini 20. yüzyıldan yarım asır önce öngördü.",
+        legacy: "Zorlayıcı otorite ile uzmanlık otoritesi arasındaki ünlü 'ayakkabıcı' ayrımını geliştirdi; İspanya ve İtalya'daki özgürlükçü işçi hareketlerinin baş esin kaynağı oldu.",
+        quote: "Sosyalizm olmadan özgürlük ayrıcalık ve adaletsizliktir; özgürlük olmadan sosyalizm ise kölelik ve vahşettir."
+      },
+      kropotkin: {
+        name: "Pyotr Kropotkin",
+        years: "1842 – 1921",
+        origin: "Moskova, Rusya",
+        role: "Anarko-Komünizm • Doğa Bilimci & Coğrafyacı",
+        img: "../assets/images/anarsizm/kropotkin.jpg",
+        works: ["Ekmeğin Fethi (1892)", "Karşılıklı Yardımlaşma (1902)", "Tarlalar, Fabrikalar ve Atölyeler (1899)"],
+        bio: "Bir Rus prensi olarak doğup aristokrat unvanlarını reddeden jeolog ve coğrafyacı Kropotkin, 19. yüzyılın Sosyal Darwinist 'güçlü olan kazanır' söylemine karşı Sibirya'da yaptığı doğa gözlemlerini ortaya koydu. Evrimin temel itici gücünün acımasız rekabet değil, tür içi ve türler arası dayanışma olduğunu bilimsel olarak savundu.",
+        legacy: "'Karşılıklı yardımlaşma' (mutual aid) kavramını hem evrimsel biyolojiye hem de çağdaş toplumsal dayanışma ağlarına kazandırdı.",
+        quote: "Doğada hayatta kalmanın ve gelişmenin en güçlü aracı acımasız rekabet değil, karşılıklı yardımlaşmadır."
+      },
+      goldman: {
+        name: "Emma Goldman",
+        years: "1869 – 1940",
+        origin: "Kaunas → New York / Londra",
+        role: "Anarko-Feminizm • Yazar & Hatip",
+        img: "../assets/images/anarsizm/goldman.jpg",
+        works: ["Anarşizm ve Diğer Denemeler (1910)", "Hayatımı Yaşarken (1931)", "Rusya'da Hayal Kırıklığım (1923)"],
+        bio: "Anarşizmi yalnızca ekonomik ve siyasal bir eleştiri olmaktan çıkarıp gündelik hayata, sanata, ifade özgürlüğüne ve kadın kurtuluşuna taşıdı. Devlet baskısının yanı sıra toplumsal normların, geleneklerin ve ataerkil yapının yarattığı görünmez hapishaneleri cesurca sorguladı.",
+        legacy: "Kişisel özgürlük ile toplumsal devrimi birleştirerek anarko-feminizmin ve modern özgürlükçü kültür eleştirisinin öncüsü oldu.",
+        quote: "Özgürleşme, bireyin önce kendi zihnindeki ve ruhundaki tiranı alt etmesiyle başlar."
+      },
+      tolstoy: {
+        name: "Lev Tolstoy",
+        years: "1828 – 1910",
+        origin: "Yasnaya Polyana, Rusya",
+        role: "Pasifist Anarşizm • Romancı & Ahlak Filozofu",
+        img: "../assets/images/anarsizm/tolstoy.jpg",
+        works: ["Tanrı'nın Egemenliği İçinizdedir (1894)", "İtiraflarım (1882)", "Savaş ve Barış (1869)"],
+        bio: "Dünya edebiyatının dev romancısı, ömrünün son otuz yılında devlet şiddetini, zorunlu askerliği, özel mülkiyeti ve kurumsal kiliseyi reddeden radikal bir şiddet karşıtı (pasifist) anarşizm geliştirdi. Kötülüğe şiddetle direnmemeyi ve gayrimeşru otoriteyle iş birliğini reddetmeyi savundu.",
+        legacy: "Sivil itaatsizlik ve pasif direniş üzerine yazıları Mahatma Gandhi ile doğrudan mektuplaşmasına yol açtı ve 20. yüzyıl şiddetsiz hak mücadelelerini derinden etkiledi.",
+        quote: "Hükümetlerin gücü, halkın cehaletine ve şiddete boyun eğme alışkanlığına dayanır."
+      }
+    };
+
+    const STREAMS = {
+      komunizm: {
+        title: "Anarko-Komünizm",
+        badge: "Ortak Paylaşım & Dayanışma",
+        figures: "Pyotr Kropotkin, Errico Malatesta, Emma Goldman",
+        summary: "Hem devletin hem de piyasa ekonomisi ile ücretli emeğin tamamen kaldırılmasını savunur. Üretim araçları ve toplumsal zenginlik ortak mülkiyette bulunur; dağıtım ise 'herkesten yeteneğine göre, herkese ihtiyacına göre' ilkesine göre gönüllü komünler aracılığıyla yürütülür.",
+        focus: "Mülksüz, parasız ve devletsiz komünal yaşam"
+      },
+      sendikalizm: {
+        title: "Anarko-Sendikalizm",
+        badge: "Emek & Doğrudan Eylem",
+        figures: "Rudolf Rocker, Fernand Pelloutier, İspanya CNT Hareketi",
+        summary: "Toplumsal dönüşümün ana aracı olarak bürokratikleşmemiş, devrimci ve yatay örgütlü işçi sendikalarını görür. Siyasi partiler yerine genel grev, boykot ve işyeri özyönetimi gibi doğrudan eylem yöntemleriyle hem kapitalizmi hem de devleti aşmayı hedefler.",
+        focus: "İşçi özyönetimi, genel grev ve üretim federasyonları"
+      },
+      bireyci: {
+        title: "Bireyci Anarşizm",
+        badge: "Bireysel Özerklik",
+        figures: "Max Stirner, Henry David Thoreau, Benjamin Tucker",
+        summary: "Bireyin benzersizliğini ve özerkliğini her türlü kolektif baskının —devlet, ulus, din, gelenek ya da ideoloji— üstünde tutar. Toplumsal ilişkilerin yalnızca özgür bireylerin kendi rızasıyla kurduğu 'egolar birliği' ve gönüllü sözleşmeler üzerinden şekillenmesini savunur.",
+        focus: "Vicdan özgürlüğü, sivil itaatsizlik ve özerk birey"
+      },
+      feminizm: {
+        title: "Anarko-Feminizm",
+        badge: "Ataerki & Hiyerarşi Karşıtlığı",
+        figures: "Emma Goldman, Voltairine de Cleyre, Mujeres Libres",
+        summary: "Ataerkiyi, devlet ve kapitalizmle iç içe geçmiş en köklü hiyerarşi biçimi olarak görür. Ev içi emekten kamusal alana kadar her türlü cinsiyet temelli tahakküm yıkılmadan gerçek bir özgürlükçü devrimin mümkün olamayacağını savunur.",
+        focus: "Kişisel olanın politikliği ve cinsiyet eşitliği"
+      },
+      ekoloji: {
+        title: "Toplumsal Ekoloji & Yeşil Anarşizm",
+        badge: "Doğa & Özgürlükçü Belediyecilik",
+        figures: "Murray Bookchin, Élisée Reclus",
+        summary: "İnsanın doğa üzerindeki tahakkümünün, tarihsel olarak insanın insan üzerindeki tahakkümünden doğduğunu öne sürer. Ekolojik krize karşı merkezi devletlerin veya piyasanın değil; doğayla uyumlu, yerel ve doğrudan demokratik kent meclislerinin çözüm olacağını savunur.",
+        focus: "Ekolojik denge, yerel meclisler ve tahakkümsüz kentler"
+      }
+    };
+
+    // Thinker Modal
+    const thinkerModal = document.getElementById('thinkerModal');
+    const modalThinkerBody = document.getElementById('modalThinkerBody');
+    const modalCounter = document.getElementById('modalCounter');
+    const closeThinkerModal = document.getElementById('closeThinkerModal');
+    const prevThinkerBtn = document.getElementById('prevThinkerBtn');
+    const nextThinkerBtn = document.getElementById('nextThinkerBtn');
+    let activeThinkerIdx = 0;
+
+    function openThinkerModal(key) {
+      const idx = THINKER_ORDER.indexOf(key);
+      if (idx === -1) return;
+      activeThinkerIdx = idx;
+      const t = THINKERS[key];
+      modalCounter.textContent = `${idx + 1} / ${THINKER_ORDER.length}`;
+
+      modalThinkerBody.innerHTML = `
+        <div class="modal-grid">
+          <div>
+            <div class="modal-portrait-frame">
+              <img src="${t.img}" alt="${t.name}" />
+            </div>
+            <div style="margin-top:0.65rem; display:flex; justify-content:space-between; font-size:0.78rem; color:var(--muted); padding:0 0.2rem;">
+              <span>${t.origin}</span>
+              <strong style="font-family:var(--font-mono); color:var(--ink);">${t.years}</strong>
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:0.95rem;">
+            <div>
+              <span style="display:inline-block; font-size:0.74rem; font-weight:700; padding:0.25rem 0.65rem; border-radius:999px; background:var(--accent-soft); color:var(--accent); margin-bottom:0.5rem;">${t.role}</span>
+              <h3 id="modalThinkerName" style="font-family:var(--font-serif); font-size:1.75rem; line-height:1.15; margin:0;">${t.name}</h3>
+            </div>
+            <p style="font-family:var(--font-serif); font-size:1rem; line-height:1.72; margin:0;">${t.bio}</p>
+            <blockquote class="quote-card" style="background:var(--bg); padding:1rem 1.15rem;">
+              <div class="eyebrow-label" style="margin-bottom:0.35rem;">Öne Çıkan Söz</div>
+              <p style="font-size:1rem; margin:0;">“${t.quote}”</p>
+            </blockquote>
+            <div>
+              <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700; margin-bottom:0.3rem;">Düşünsel Mirası</div>
+              <p style="font-size:0.88rem; line-height:1.6; margin:0;">${t.legacy}</p>
+            </div>
+            <div>
+              <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700;">Başlıca Eserleri</div>
+              <div class="modal-works">
+                ${t.works.map(w => `<span class="work-chip">${w}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      thinkerModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      closeThinkerModal.focus();
+    }
+
+    function closeThinker() {
+      thinkerModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-open-thinker]').forEach(el => {
+      el.addEventListener('click', () => openThinkerModal(el.dataset.openThinker));
+    });
+    closeThinkerModal.addEventListener('click', closeThinker);
+    thinkerModal.addEventListener('click', e => { if (e.target === thinkerModal) closeThinker(); });
+    prevThinkerBtn.addEventListener('click', () => openThinkerModal(THINKER_ORDER[(activeThinkerIdx - 1 + THINKER_ORDER.length) % THINKER_ORDER.length]));
+    nextThinkerBtn.addEventListener('click', () => openThinkerModal(THINKER_ORDER[(activeThinkerIdx + 1) % THINKER_ORDER.length]));
+
+    // Photo Lightbox
+    const photoLightbox = document.getElementById('photoLightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const closeLightbox = document.getElementById('closeLightbox');
+
+    function closePhoto() {
+      photoLightbox.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    document.querySelectorAll('.photo-zoom-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const img = btn.querySelector('img');
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = btn.dataset.caption || '';
+        photoLightbox.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    closeLightbox.addEventListener('click', closePhoto);
+    photoLightbox.addEventListener('click', e => { if (e.target === photoLightbox) closePhoto(); });
+
+    // Keyboard Support
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (!thinkerModal.classList.contains('hidden')) closeThinker();
+        if (!photoLightbox.classList.contains('hidden')) closePhoto();
+      } else if (!thinkerModal.classList.contains('hidden')) {
+        if (e.key === 'ArrowLeft') prevThinkerBtn.click();
+        if (e.key === 'ArrowRight') nextThinkerBtn.click();
+      }
+    });
+
+    // Spectrum Tabs
+    const streamPanel = document.getElementById('streamPanel');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    function renderStream(key) {
+      const s = STREAMS[key];
+      if (!s) return;
+      tabBtns.forEach(btn => btn.setAttribute('aria-selected', btn.dataset.stream === key ? 'true' : 'false'));
+      streamPanel.innerHTML = `
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.85rem;">
+          <h3 style="font-family:var(--font-serif); font-size:1.65rem; margin:0;">${s.title}</h3>
+          <span style="font-family:var(--font-sans); font-size:0.75rem; font-weight:700; padding:0.28rem 0.75rem; border-radius:999px; background:var(--accent-soft); color:var(--accent);">${s.badge}</span>
+        </div>
+        <p style="margin:0; font-size:1.05rem; line-height:1.8;">${s.summary}</p>
+        <div class="stream-meta-grid">
+          <div>
+            <span style="display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); margin-bottom:0.25rem;">Öne Çıkan İsimler / Hareketler</span>
+            <strong style="font-size:0.9rem;">${s.figures}</strong>
+          </div>
+          <div>
+            <span style="display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); margin-bottom:0.25rem;">Odak Ekseni</span>
+            <strong style="font-size:0.9rem;">${s.focus}</strong>
+          </div>
+        </div>
+      `;
+    }
+    tabBtns.forEach(btn => btn.addEventListener('click', () => renderStream(btn.dataset.stream)));
+    renderStream('komunizm');
+
+    // Diagram Switcher
+    const diagBtns = document.querySelectorAll('.diag-btn');
+    const diagramGrid = document.getElementById('diagramGrid');
+    const panelHierarchy = document.getElementById('panelHierarchy');
+    const panelNetwork = document.getElementById('panelNetwork');
+    diagBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.diagram;
+        diagBtns.forEach(b => b.classList.toggle('is-active', b.dataset.diagram === mode));
+        if (mode === 'compare') {
+          diagramGrid.className = 'two-col';
+          panelHierarchy.classList.remove('hidden');
+          panelNetwork.classList.remove('hidden');
+        } else if (mode === 'hierarchy') {
+          diagramGrid.className = 'two-col single-centered';
+          panelHierarchy.classList.remove('hidden');
+          panelNetwork.classList.add('hidden');
+        } else {
+          diagramGrid.className = 'two-col single-centered';
+          panelHierarchy.classList.add('hidden');
+          panelNetwork.classList.remove('hidden');
+        }
+      });
+    });
+
+    // Q&A Accordion
+    document.querySelectorAll('.qa-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const expanded = trigger.getAttribute('aria-expanded') === 'true';
+        const body = trigger.nextElementSibling;
+        const icon = trigger.querySelector('.qa-icon');
+        trigger.setAttribute('aria-expanded', String(!expanded));
+        body.classList.toggle('hidden', expanded);
+        icon.textContent = expanded ? '+' : '−';
+      });
+    });
+
+    // Font Size & Dark Mode Controls
+    const articleRoot = document.getElementById('articleRoot');
+    const sizes = ['text-sm-mode', '', 'text-lg-mode'];
+    let sizeIndex = 1;
+    function applySize() {
+      articleRoot.classList.remove('text-sm-mode', 'text-lg-mode');
+      if (sizes[sizeIndex]) articleRoot.classList.add(sizes[sizeIndex]);
+    }
+    document.getElementById('fontDown').addEventListener('click', () => { if (sizeIndex > 0) { sizeIndex--; applySize(); } });
+    document.getElementById('fontUp').addEventListener('click', () => { if (sizeIndex < sizes.length - 1) { sizeIndex++; applySize(); } });
+
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const dark = document.body.classList.toggle('dark-mode');
+      themeToggle.textContent = dark ? '☀' : '☾';
+      themeToggle.title = dark ? 'Gündüz modu' : 'Gece modu';
+    });
+
+    // Progress Bar
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      progressBar.style.width = pct + '%';
+    }, { passive: true });
+  </script>
+</body>
+</html>
