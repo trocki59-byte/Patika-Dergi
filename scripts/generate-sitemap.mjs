@@ -8,6 +8,7 @@ const pages = [
   'yazilar/kibbutz-koyleri.html',
   'yazilar/isvicre-alplerin-golgesinde.html',
   'mimari/dere-kenari-kutuk-ev.html',
+  'mimari/150m2-modern-iskandinav-kutuk-ev.html',
   '', 'doga.html', 'gezi.html', 'sanat.html', 'felsefe.html', 'mimari.html',
   'mimari/cotswold-tas-evi.html', 'mimari/wisteria-evi-oda-oda.html', 'hakkimizda.html', 'iletisim.html', 'gizlilik.html',
   'yazilar/ormanin-hafizasi.html', 'yazilar/istrancalarda-sessiz-bir-sabah.html',
